@@ -1,0 +1,25 @@
+@import './variable';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-main;
+  background-color: $bg-color;
+  color: $text-color;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: $spacing-lg;
+  h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: $primary-color;
+    font-family: $font-h1;
+  }
+}
